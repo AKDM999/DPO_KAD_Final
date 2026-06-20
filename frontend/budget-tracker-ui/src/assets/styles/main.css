@@ -1,0 +1,81 @@
+/* Light theme (default) */
+:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f5f5dc;
+  --text-primary: #333333;
+  --text-secondary: #6c757d;
+  --border-color: #dee2e6;
+  --card-bg: #ffffff;
+  --navbar-bg: #f5f5dc;
+}
+
+[data-bs-theme="dark"] {
+  --bg-primary: #1a1c2b;
+  --bg-secondary: #22223b;
+  --text-primary: #e9ecef;
+  --text-secondary: #adb5bd;
+  --border-color: #4a4e69;
+  --card-bg: #22223b;
+  --navbar-bg: #1a1c2b;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.navbar {
+  background-color: var(--navbar-bg) !important;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.card {
+  background-color: var(--card-bg);
+  border-color: var(--border-color);
+}
+
+.card-header {
+  background-color: var(--bg-secondary);
+  border-bottom-color: var(--border-color);
+}
+
+.text-muted {
+  color: var(--text-secondary) !important;
+}
+
+.budget-card {
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.budget-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card {
+  border-left: 4px solid;
+}
+
+.stat-card.income {
+  border-left-color: #28a745;
+}
+
+.stat-card.expense {
+  border-left-color: #dc3545;
+}
+
+.stat-card.balance {
+  border-left-color: #007bff;
+}
+
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.3s ease;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
